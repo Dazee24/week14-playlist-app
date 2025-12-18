@@ -1,5 +1,5 @@
 // songsData.js
-// This is our starter data for the playlist.
+// This is my starter data for the playlist.
 // The App component loads this into React state.
 
 export const songsData = [
