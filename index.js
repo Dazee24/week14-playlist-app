@@ -1,5 +1,5 @@
 // index.js
-// This is the entry file React uses to load your App component.
+// This is the entry file React uses to load the App component.
 
 import React from "react";
 import ReactDOM from "react-dom/client";
